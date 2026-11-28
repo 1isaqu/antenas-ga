@@ -12,7 +12,7 @@ for i = 1:n_exec
     p.semente = i;
     R{i} = ga_antenas(p); b = R{i}.melhor;
     tab(i,:) = [i, b.n_antenas, b.area, b.percentual, b.fitness, R{i}.ger_convergencia];
-    fprintf('exec %2d: %d antena(s)  %.2f km2 (%.2f%%)  fit %.4f  conv. ger %d\n', tab(i,2:end));
+    fprintf('exec %2d: %d antena(s)  %.2f km2 (%.2f%%)  fit %.4f  conv. ger %d\n', tab(i,:));
 end
 
 % --- estatisticas --------------------------------------------------------
