@@ -102,3 +102,12 @@ Leituras:
 ## Limitações
 - Área por grade é aproximada (resolução 0,1 km → erro da ordem de 0,1%); o corner case do cenário literal (cantos exatamente a 10 km) é tratado pelo centro de célula.
 - Resultados obtidos em MATLAB R2026b. Em GNU Octave os números por semente diferem (gerador de números aleatórios distinto), mas o comportamento qualitativo é o mesmo.
+
+## Autores
+Trabalho em grupo da disciplina (AED). Participaram:
+
+| Integrante | GitHub | Participação |
+|---|---|---|
+| Isaque Carvalho | [@1isaqu](https://github.com/1isaqu) | Repositório, execução dos experimentos no MATLAB, análise dos resultados |
+| Samuel Abrenhosa | [@samuelabrenhosa](https://github.com/samuelabrenhosa) | Vídeo de demonstração do código (5 min) apresentado ao professor |
+| Matheus Kottwitz | [@matheuskottwitz2-byte](https://github.com/matheuskottwitz2-byte) | Vídeo de demonstração do código (5 min) apresentado ao professor |
